@@ -10,7 +10,9 @@ Explore my portfolio to see how I have applied my skills to real-world projects,
 Feel free to navigate through the sections to learn more about my work.
 
 ---
+
 **Quick Links:**
 - [Case Studies](./Case-Studies)
 - [Skill Highlights](./Skill-Highlights)
 - [Projects](./Projects)
+- [Contact Information](./Contact)
